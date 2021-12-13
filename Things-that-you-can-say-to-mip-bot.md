@@ -5,6 +5,8 @@ Remember that commands always start with "!"
 
 "!clear" -Clears the screen
 
+!"MW-CE" -Opens MW-CE
+
 ## some things you can say to MIP-BOT
 
 "how are you"
